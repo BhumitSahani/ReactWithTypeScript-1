@@ -1,4 +1,5 @@
 import {JSX} from 'react'
+import reactLogo from '../src/assets/react.svg';
 
 export default function Navbar():JSX.Element{
     return (
